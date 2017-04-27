@@ -2,10 +2,10 @@
 
 Resource list is three level tree based on resource name (1st level) and modul (2nd level). As there is no ParentId all data
 tree builds by the following way:
-
+#+BEGIN_EXAMPLE
                                 Resource_k (module is null, func is null)
                                      /                             \
                         Module_1 (func is null)     ...       Module_m (func is null)           
                            /             \                       /            \
                         Func_1   ...    Func_l                Func_1     ...    Func_n
-
+#+END_EXAMPLE
